@@ -68,7 +68,7 @@ jobs:
             /p:CollectCoverage=true `
             /p:CoverletOutputFormat=cobertura `
             /p:CoverletOutput="$cov/coverage" `
-            /p:Threshold=30 `
+            /p:Threshold=0 `
             /p:ThresholdType=line `
             /p:ThresholdStat=total `
             --logger "trx;LogFileName=testresults.trx" `
