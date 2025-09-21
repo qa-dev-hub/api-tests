@@ -1,5 +1,11 @@
 # API Test Automation
 
+[![API CI](https://github.com/qa-dev-hub/api-tests/actions/workflows/api-ci.yml/badge.svg)](https://github.com/qa-dev-hub/api-tests/actions/workflows/api-ci.yml)
+[![UI (Playwright)](https://github.com/qa-dev-hub/api-tests/actions/workflows/ui-ci.yml/badge.svg)](https://github.com/qa-dev-hub/api-tests/actions/workflows/ui-ci.yml)
+
+This repository contains a .NET 8 API test framework and Playwright UI tests...
+
+
 This repository contains a .NET 8 / C# API test automation framework, built as part of ongoing QA Automation upskilling and CI/CD practice.
 
 ## 📌 Tech Stack
