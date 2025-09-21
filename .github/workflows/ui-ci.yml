@@ -58,6 +58,12 @@ jobs:
           name: playwright-report
           path: ui/playwright-report
           if-no-files-found: warn
+      
+      - name: Summarize UI run
+        if: always()
+        run: |
+          echo "## UI Summary" >> $GITHUB_STEP_SUMMARY
+          echo "- HTML report in artifacts: **playwright-report**" >> $GITHUB_STEP_SUMMARY
 
       - name: Upload Traces (on failure)
         if: failure()

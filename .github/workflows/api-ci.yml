@@ -56,7 +56,7 @@ jobs:
             /p:Threshold=0 \
             /p:ThresholdType=line \
             /p:ThresholdStat=total
-
+      
       - name: Install ReportGenerator
         run: dotnet tool install --global dotnet-reportgenerator-globaltool
 
@@ -83,3 +83,11 @@ jobs:
           name: coverage-report
           path: CoverageReport/**
           if-no-files-found: warn
+
+      - name: Summarize test results
+        if: always()
+        run: |
+          echo "## Test Summary" >> $GITHUB_STEP_SUMMARY
+          echo "- API: \`dotnet test\` with coverage" >> $GITHUB_STEP_SUMMARY
+          echo "- Coverage report: see artifacts → coverage-report/index.html" >> $GITHUB_STEP_SUMMARY
+
