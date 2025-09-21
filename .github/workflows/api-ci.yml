@@ -49,12 +49,6 @@ jobs:
 
       - name: Test + Coverage (Cobertura)
         run: |
-          API_BASE_URL=$(API_BASE_URL) \
-          API_LOGIN_PATH=$(API_LOGIN_PATH) \
-          API_USERNAME=$(API_USERNAME) \
-          API_PASSWORD=$(API_PASSWORD) \
-          API_KEY_HEADER=$(API_KEY_HEADER) \
-          API_KEY=$(API_KEY) \
           dotnet test --configuration Release \
             --no-build \
             --logger "trx;LogFileName=testresults.trx" \
