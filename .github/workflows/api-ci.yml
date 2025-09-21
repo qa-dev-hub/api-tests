@@ -61,7 +61,6 @@ jobs:
         run: dotnet tool install --global dotnet-reportgenerator-globaltool
 
       - name: Generate Coverage Report
-        shell: bash
         run: |
           export PATH="$PATH:~/.dotnet/tools"
           reportgenerator \
