@@ -1,15 +1,12 @@
 using WireMock.Server;
 using WireMock.RequestBuilders;
 using WireMock.ResponseBuilders;
-using System;
-using System.Net.Http;
-using System.Threading.Tasks;
-using NUnit.Framework;
+using ApiClientLib;
 
 public class HealthTests : IDisposable
 {
     private readonly WireMockServer _server;
-    private readonly ApiClient _client;
+    private readonly HttpApiClient _client;
 
     public HealthTests()
     {
@@ -18,7 +15,7 @@ public class HealthTests : IDisposable
                .RespondWith(Response.Create().WithStatusCode(200));
 
         var http = new HttpClient { BaseAddress = new Uri(_server.Urls[0]) };
-        _client = new ApiClient(http);
+        _client = new HttpApiClient(http);
     }
 
     [Test(Description = "Health returns true on 200")]

@@ -21,7 +21,7 @@ public class HealthTests
     }
 
     [TearDown]
-    public void Teardown() => _server.Stop();
+    public void Teardown() => _server.Dispose();
 
     [Test, Description("Health returns true on 200")]
     public async Task Health_Returns_True_On_200()

@@ -21,7 +21,7 @@ public class LoginTests
     }
 
     [TearDown]
-    public void Teardown() => _server.Stop();
+    public void Teardown() => _server.Dispose();
 
     [Test, Description("Login returns token string on 200")]
     public async Task Login_Returns_Token()

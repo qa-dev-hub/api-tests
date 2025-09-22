@@ -23,7 +23,7 @@ public class ApiKeyHeaderTests
     }
 
     [TearDown]
-    public void Teardown() => _server.Stop();
+    public void Teardown() => _server.Dispose();
 
     [Test, Description("Sends API key header")]
     public async Task Sends_Api_Key_Header()

@@ -3,8 +3,6 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiTests", "ApiTests.csproj", "{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}"
-EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiClient", "src\ApiClient\ApiClient.csproj", "{407EF9DC-EBE3-4E42-BBE2-8D1F2E717831}"
@@ -23,18 +21,6 @@ Global
 		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Debug|x64.Build.0 = Debug|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Debug|x86.Build.0 = Debug|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Release|x64.ActiveCfg = Release|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Release|x64.Build.0 = Release|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Release|x86.ActiveCfg = Release|Any CPU
-		{8517DADC-CDA5-0FC7-2FB4-251BD5AE90E0}.Release|x86.Build.0 = Release|Any CPU
 		{407EF9DC-EBE3-4E42-BBE2-8D1F2E717831}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{407EF9DC-EBE3-4E42-BBE2-8D1F2E717831}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{407EF9DC-EBE3-4E42-BBE2-8D1F2E717831}.Debug|x64.ActiveCfg = Debug|Any CPU
